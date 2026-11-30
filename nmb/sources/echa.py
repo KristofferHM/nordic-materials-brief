@@ -70,6 +70,9 @@ def parse_page(html: str) -> dict:
     parser = _MetaParser()
     try:
         parser.feed(html or "")
+        # close() flushes character data still buffered: without it, text inside an
+        # unclosed <title> is silently dropped on newer CPython releases.
+        parser.close()
     except Exception:  # pragma: no cover - html.parser is lenient
         pass
     title = " ".join(parser.title.split())[:MAX_TITLE]
