@@ -1,0 +1,703 @@
+{
+  "iterationNextToken": "AAABoinJBWwAHehcBTmIXHZx+6g9l/RbwCEo6W2fHpX8R/DtwZxYTbPbVf5yNW36CxNpZa+YpTYKPim3Zc/0IhCQiIEkgMO4zFWcHwK0/M40p03iw1bS",
+  "notices": [
+    {
+      "buyer-country": [
+        "FIN"
+      ],
+      "buyer-name": {
+        "fin": [
+          "HUS-yhtymä"
+        ]
+      },
+      "classification-cpv": [
+        "33100000",
+        "38000000",
+        "38000000",
+        "50421000",
+        "50421000"
+      ],
+      "description-lot": {
+        "fin": [
+          "HUS-yhtymä pyytää tarjouksia perus-PCR-laitteista tämän tarjouspyynnön ja sen liitteiden mukaisesti. Hankinta on jaettu kahteen osa-alueeseen. Tarjoaja voi jättää tarjouksen joko yhteen tai molempiin osa-alueisiin: 1. Peruslaite 2. Vaativa laite Kummallekin osa-alueelle valitaan yksi (1) toimittaja. Tarjousten valintaperusteena on halvin hinta. Mikäli sama tarjoaja valitaan toimittajaksi molempiin osa-alueisiin, hankintayksikkö varaa oikeuden yhdistää osa-alueet samaan hankintasopimukseen. Sopimuksen pääasiallinen käyttäjä on HUS Diagnostiikkakeskuksen genetiikan laboratorio, mutta sopimusta voivat hyödyntää kaikki HUS-yhtymän yksiköt. Hankinnan kohteena ovat tarjouspyynnön vaatimusten mukaiset PCR-laitteet sekä niiden toimitukseen, asennukseen, käyttöönottoon, takuuseen, tekniseen tukeen ja muihin tarjouspyynnössä tai sen liitteissä määriteltyihin palveluihin liittyvät velvoitteet. Tarjoajan tulee lisäksi tarjota laitteille takuuajan jälkeiset huoltopalvelut tarjouspyynnön ja sen liitteenä olevan huoltosopimusluonnoksen mukaisesti. Laitteita koskeva hankintasopimus tai hankintasopimukset ovat voimassa määräaikaisina kaksi (2) vuotta, minkä jälkeen sopimus jatkuu toistaiseksi voimassa olevana. Tilaaja päättää erikseen takuuajan jälkeisen, toistaiseksi voimassa olevan huoltosopimuksen tekemisestä tarjouspyynnön ja sen liitteenä olevan huoltosopimusluonnoksen mukaisesti. Huoltosopimuksen piiriin kuuluvat laitteet yksilöidään huoltosopimuksen laitelistauksessa, jota voidaan päivittää tilaajan tarpeiden mukaisesti. Arvioidut vuosittaiset hankintamäärät ovat osa-alueessa 1 (Peruslaite) noin 1-3 laitetta ja osa-alueessa 2 (Vaativa laite) noin 1 laite. Kyseessä ovat arviot, eikä hankintayksikkö sitoudu ilmoitettuihin hankintamääriin. Laitteita ja huoltopalveluita hankitaan tilaajan tarpeen mukaan, ja toteutuvat hankintamäärät voivat olla arvioituja suurempia tai pienempiä. Hankinnan kohde ja sitä koskevat vaatimukset on kuvattu tarkemmin tarjouspyynnössä ja sen liitteissä.",
+          "HUS-yhtymä pyytää tarjouksia perus-PCR-laitteista tämän tarjouspyynnön ja sen liitteiden mukaisesti. Hankinta on jaettu kahteen osa-alueeseen. Tarjoaja voi jättää tarjouksen joko yhteen tai molempiin osa-alueisiin: 1. Peruslaite 2. Vaativa laite Kummallekin osa-alueelle valitaan yksi (1) toimittaja. Tarjousten valintaperusteena on halvin hinta. Mikäli sama tarjoaja valitaan toimittajaksi molempiin osa-alueisiin, hankintayksikkö varaa oikeuden yhdistää osa-alueet samaan hankintasopimukseen. Sopimuksen pääasiallinen käyttäjä on HUS Diagnostiikkakeskuksen genetiikan laboratorio, mutta sopimusta voivat hyödyntää kaikki HUS-yhtymän yksiköt. Hankinnan kohteena ovat tarjouspyynnön vaatimusten mukaiset PCR-laitteet sekä niiden toimitukseen, asennukseen, käyttöönottoon, takuuseen, tekniseen tukeen ja muihin tarjouspyynnössä tai sen liitteissä määriteltyihin palveluihin liittyvät velvoitteet. Tarjoajan tulee lisäksi tarjota laitteille takuuajan jälkeiset huoltopalvelut tarjouspyynnön ja sen liitteenä olevan huoltosopimusluonnoksen mukaisesti. Laitteita koskeva hankintasopimus tai hankintasopimukset ovat voimassa määräaikaisina kaksi (2) vuotta, minkä jälkeen sopimus jatkuu toistaiseksi voimassa olevana. Tilaaja päättää erikseen takuuajan jälkeisen, toistaiseksi voimassa olevan huoltosopimuksen tekemisestä tarjouspyynnön ja sen liitteenä olevan huoltosopimusluonnoksen mukaisesti. Huoltosopimuksen piiriin kuuluvat laitteet yksilöidään huoltosopimuksen laitelistauksessa, jota voidaan päivittää tilaajan tarpeiden mukaisesti. Arvioidut vuosittaiset hankintamäärät ovat osa-alueessa 1 (Peruslaite) noin 1-3 laitetta ja osa-alueessa 2 (Vaativa laite) noin 1 laite. Kyseessä ovat arviot, eikä hankintayksikkö sitoudu ilmoitettuihin hankintamääriin. Laitteita ja huoltopalveluita hankitaan tilaajan tarpeen mukaan, ja toteutuvat hankintamäärät voivat olla arvioituja suurempia tai pienempiä. Hankinnan kohde ja sitä koskevat vaatimukset on kuvattu tarkemmin tarjouspyynnössä ja sen liitteissä."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/821783-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/821783-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/821783-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/821783-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/821783-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/821783-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/821783-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/821783-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/821783-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/821783-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/821783-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/821783-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/821783-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/821783-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/821783-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/821783-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/821783-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/821783-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/821783-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/821783-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/821783-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/821783-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/821783-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/821783-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/821783-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/821783-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/821783-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/821783-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/821783-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/821783-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/821783-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/821783-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/821783-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/821783-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/821783-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/821783-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/821783-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/821783-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/821783-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/821783-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/821783-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/821783-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/821783-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/821783-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/821783-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/821783-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/821783-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/821783-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/821783-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/821783-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/821783-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/821783-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/821783-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/821783-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/821783-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/821783-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/821783-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/821783-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/821783-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/821783-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/821783-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/821783-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/821783-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/821783-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/821783-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/821783-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/821783-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/821783-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/821783-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/821783-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/821783-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/821783-2026/pdf"
+        },
+        "pdfs": {
+          "FIN": "https://ted.europa.eu/fi/notice/821783-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/821783-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Финлaндия – Медицинско оборудване – Perus-PCR-laitteet",
+        "ces": "Finsko – Zdravotnické přístroje – Perus-PCR-laitteet",
+        "dan": "Finland – Medicinsk udstyr – Perus-PCR-laitteet",
+        "deu": "Finnland – Medizinische Geräte – Perus-PCR-laitteet",
+        "ell": "Φινλανδία – Ιατρικές συσκευές – Perus-PCR-laitteet",
+        "eng": "Finland – Medical equipments – Perus-PCR-laitteet",
+        "est": "Soome – Meditsiiniseadmed – Perus-PCR-laitteet",
+        "fin": "Suomi – Lääketieteelliset laitteet – Perus-PCR-laitteet",
+        "fra": "Finlande – Équipements médicaux – Perus-PCR-laitteet",
+        "gle": "An Fhionlainn – Medical equipments – Perus-PCR-laitteet",
+        "hrv": "Finska – Medicinske naprave – Perus-PCR-laitteet",
+        "hun": "Finnország – Orvosi felszerelések – Perus-PCR-laitteet",
+        "ita": "Finlandia – Apparecchiature mediche – Perus-PCR-laitteet",
+        "lav": "Somija – Medicīniskās ierīces – Perus-PCR-laitteet",
+        "lit": "Suomija – Medicinos įranga – Perus-PCR-laitteet",
+        "mlt": "Il-Finlandja – Tagħmir mediku – Perus-PCR-laitteet",
+        "nld": "Finland – Medische apparatuur – Perus-PCR-laitteet",
+        "pol": "Finlandia – Urządzenia medyczne – Perus-PCR-laitteet",
+        "por": "Finlândia – Equipamento médico – Perus-PCR-laitteet",
+        "ron": "Finlanda – Echipamente medicale – Perus-PCR-laitteet",
+        "slk": "Fínsko – Zdravotnícke vybavenie – Perus-PCR-laitteet",
+        "slv": "Finska – Medicinska oprema – Perus-PCR-laitteet",
+        "spa": "Finlandia – Equipamiento médico – Perus-PCR-laitteet",
+        "swe": "Finland – Medicinsk utrustning – Perus-PCR-laitteet"
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-26+01:00",
+      "publication-number": "821783-2026"
+    },
+    {
+      "buyer-country": [
+        "FIN"
+      ],
+      "buyer-name": {
+        "fin": [
+          "Lappeenrannan kaupunki"
+        ]
+      },
+      "classification-cpv": [
+        "43220000",
+        "43220000",
+        "43220000"
+      ],
+      "description-lot": {
+        "fin": [
+          "Hankinnan kohteena on yksi Tiehöylä Lappeenrannan kaupungin kunnossapitoon TOP Finnterms 2001 -ehdon mukaisesti. Tiehöylä vaativiin talvisiin olosuhteisiin. Tiehöylän pääasiallinen käyttö on talvella polanteen poisto ja kesällä sorapintaisten teiden tasaus. Toimittaja voi tarjota 2 osa-aluetta. Käytettyä tiehöylää tai uutta tiehöylää, tai molempia. Tilaaja lopulta päättää ostaako käytetyn vai uuden. Käytetyssä tiehöylässä käyttötunnit enintään 3000 h ja enintään 4 vuotta vanha käyttöönotosta. Käytetyssä höylässä samat kriteerit kuin uudessa.",
+          "Hankinnan kohteena on yksi Tiehöylä Lappeenrannan kaupungin kunnossapitoon TOP Finnterms 2001 -ehdon mukaisesti. Tiehöylä vaativiin talvisiin olosuhteisiin. Tiehöylän pääasiallinen käyttö on talvella polanteen poisto ja kesällä sorapintaisten teiden tasaus. Toimittaja voi tarjota 2 osa-aluetta. Käytettyä tiehöylää tai uutta tiehöylää, tai molempia. Tilaaja lopulta päättää ostaako käytetyn vai uuden. Käytetyssä tiehöylässä käyttötunnit enintään 3000 h ja enintään 4 vuotta vanha käyttöönotosta. Käytetyssä höylässä samat kriteerit kuin uudessa."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/822085-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/822085-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/822085-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/822085-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/822085-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/822085-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/822085-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/822085-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/822085-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/822085-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/822085-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/822085-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/822085-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/822085-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/822085-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/822085-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/822085-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/822085-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/822085-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/822085-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/822085-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/822085-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/822085-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/822085-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/822085-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/822085-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/822085-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/822085-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/822085-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/822085-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/822085-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/822085-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/822085-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/822085-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/822085-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/822085-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/822085-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/822085-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/822085-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/822085-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/822085-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/822085-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/822085-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/822085-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/822085-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/822085-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/822085-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/822085-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/822085-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/822085-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/822085-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/822085-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/822085-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/822085-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/822085-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/822085-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/822085-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/822085-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/822085-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/822085-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/822085-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/822085-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/822085-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/822085-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/822085-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/822085-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/822085-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/822085-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/822085-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/822085-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/822085-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/822085-2026/pdf"
+        },
+        "pdfs": {
+          "FIN": "https://ted.europa.eu/fi/notice/822085-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/822085-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Финлaндия – Грейдери за разстилане на материали и за профилиране на повърхности – Tiehöylän hankinta",
+        "ces": "Finsko – Stroje na vyrovnávání a srovnávání terénu – Tiehöylän hankinta",
+        "dan": "Finland – Gradere og planeringshøvle – Tiehöylän hankinta",
+        "deu": "Finnland – Planiermaschinen und Straßenhobel – Tiehöylän hankinta",
+        "ell": "Φινλανδία – Αυτοκινούμενοι ισοπεδωτήρες και ομαλυντήρες – Tiehöylän hankinta",
+        "eng": "Finland – Graders and levellers – Tiehöylän hankinta",
+        "est": "Soome – Greiderid ja pinnaseplaneerijad – Tiehöylän hankinta",
+        "fin": "Suomi – Tiehöylät ja lanat – Tiehöylän hankinta",
+        "fra": "Finlande – Niveleuses-régleuses et niveleuses-surfaceuses – Tiehöylän hankinta",
+        "gle": "An Fhionlainn – Graders and levellers – Tiehöylän hankinta",
+        "hrv": "Finska – Grejderi i planirke – Tiehöylän hankinta",
+        "hun": "Finnország – Földgyaluk és talajegyengetők – Tiehöylän hankinta",
+        "ita": "Finlandia – Livellatrici e regolatrici – Tiehöylän hankinta",
+        "lav": "Somija – Greideri un planētāji – Tiehöylän hankinta",
+        "lit": "Suomija – Greideriai ir lygintuvai – Tiehöylän hankinta",
+        "mlt": "Il-Finlandja – Gradaturi u livellaturi – Tiehöylän hankinta",
+        "nld": "Finland – Grondschaven en egaliseermachines – Tiehöylän hankinta",
+        "pol": "Finlandia – Równiarki i niwelatory – Tiehöylän hankinta",
+        "por": "Finlândia – Niveladoras e reguladoras – Tiehöylän hankinta",
+        "ron": "Finlanda – Gredere şi nivelatoare – Tiehöylän hankinta",
+        "slk": "Fínsko – Zrovnávače (grejdery) a vyrovnávače – Tiehöylän hankinta",
+        "slv": "Finska – Grejderji in ravnalniki – Tiehöylän hankinta",
+        "spa": "Finlandia – Niveladoras – Tiehöylän hankinta",
+        "swe": "Finland – Väghyvlar och planriktmaskiner – Tiehöylän hankinta"
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-26+01:00",
+      "publication-number": "822085-2026"
+    },
+    {
+      "buyer-country": [
+        "FIN"
+      ],
+      "buyer-name": {
+        "fin": [
+          "Hyvinkään Lämpövoima Oy"
+        ]
+      },
+      "classification-cpv": [
+        "45000000",
+        "44163120",
+        "44141000",
+        "45111290",
+        "45112000",
+        "45112400",
+        "45000000",
+        "44163120",
+        "44141000",
+        "45111290",
+        "45112000",
+        "45112400"
+      ],
+      "description-lot": {
+        "fin": [
+          "Hyvinkään Lämpövoima Oy (\"Tilaaja\") hankkii kaukolämpölinjan rakennusurakan. Hankinnan kohteena on DN500 Martinlehdon kaukolämpölinjan rakentaminen täysin valmiiseen lämmöntoimituskuntoon saatettuna, tarvittavin liitos- ja muutostöineen. Rakennettavaa DN500-kaukolämpölinjaa on 2248 kanavametriä eli 4496 putkimetriä ja DN300-kaukolämpölinjaa 14 kanavametriä eli 28 putkimetriä. Rakennuspaikka sijaitsee Hyvinkään kaupungissa. Hankkeen urakkamuotona on kokonaisurakka, joka sisältää seuraavat työt ja suoritteet: 1. Maanrakennustyöt 2. Putkityöt 3. Jatkos- ja eristystyöt 4. Kaukolämpöelementtitarvikkeet (ks. urakkaohjelman kohta 4.3) 5. Kuitukaapelin suojaputkien hankinta ja asennus Hankinnan kohde on kuvattu tarkemmin alustavan tarjouspyynnön liitteissä."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/820858-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/820858-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/820858-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/820858-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/820858-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/820858-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/820858-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/820858-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/820858-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/820858-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/820858-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/820858-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/820858-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/820858-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/820858-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/820858-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/820858-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/820858-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/820858-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/820858-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/820858-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/820858-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/820858-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/820858-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/820858-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/820858-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/820858-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/820858-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/820858-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/820858-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/820858-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/820858-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/820858-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/820858-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/820858-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/820858-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/820858-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/820858-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/820858-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/820858-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/820858-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/820858-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/820858-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/820858-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/820858-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/820858-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/820858-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/820858-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/820858-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/820858-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/820858-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/820858-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/820858-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/820858-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/820858-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/820858-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/820858-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/820858-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/820858-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/820858-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/820858-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/820858-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/820858-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/820858-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/820858-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/820858-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/820858-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/820858-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/820858-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/820858-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/820858-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/820858-2026/pdf"
+        },
+        "pdfs": {
+          "FIN": "https://ted.europa.eu/fi/notice/820858-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/820858-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Финлaндия – Строителни и монтажни работи – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "ces": "Finsko – Stavební práce – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "dan": "Finland – Bygge- og anlægsarbejder – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "deu": "Finnland – Bauarbeiten – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "ell": "Φινλανδία – Κατασκευαστικές εργασίες – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "eng": "Finland – Construction work – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "est": "Soome – Ehitustööd – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "fin": "Suomi – Rakennustyöt – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "fra": "Finlande – Travaux de construction – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "gle": "An Fhionlainn – Construction work – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "hrv": "Finska – Građevinski radovi – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "hun": "Finnország – Építési munkák – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "ita": "Finlandia – Lavori di costruzione – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "lav": "Somija – Celtniecības darbi – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "lit": "Suomija – Statybos darbai – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "mlt": "Il-Finlandja – Xogħol tal-kostruzzjoni – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "nld": "Finland – Bouwwerkzaamheden – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "pol": "Finlandia – Roboty budowlane – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "por": "Finlândia – Construção – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "ron": "Finlanda – Lucrări de construcţii – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "slk": "Fínsko – Stavebné práce – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "slv": "Finska – Gradbena dela – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "spa": "Finlandia – Trabajos de construcción – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää",
+        "swe": "Finland – Anläggningsarbete – Kaukolämmön siirtolinjan rakentaminen DN500, Hyvinkää"
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-26+01:00",
+      "publication-number": "820858-2026"
+    },
+    {
+      "buyer-country": [
+        "NOR"
+      ],
+      "buyer-name": {
+        "eng": [
+          "Sola kommune"
+        ]
+      },
+      "classification-cpv": [
+        "14210000",
+        "14200000",
+        "14212000",
+        "14212400",
+        "14213300",
+        "14210000",
+        "14200000",
+        "14212000",
+        "14212400",
+        "14213300"
+      ],
+      "description-lot": {
+        "eng": [
+          "Framework agreement for the procurement of assorted matter and the delivery of matter for a landfill site."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/820807-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/820807-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/820807-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/820807-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/820807-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/820807-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/820807-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/820807-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/820807-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/820807-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/820807-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/820807-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/820807-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/820807-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/820807-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/820807-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/820807-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/820807-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/820807-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/820807-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/820807-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/820807-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/820807-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/820807-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/820807-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/820807-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/820807-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/820807-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/820807-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/820807-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/820807-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/820807-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/820807-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/820807-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/820807-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/820807-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/820807-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/820807-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/820807-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/820807-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/820807-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/820807-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/820807-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/820807-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/820807-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/820807-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/820807-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/820807-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/820807-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/820807-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/820807-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/820807-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/820807-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/820807-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/820807-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/820807-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/820807-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/820807-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/820807-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/820807-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/820807-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/820807-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/820807-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/820807-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/820807-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/820807-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/820807-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/820807-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/820807-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/820807-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/820807-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/820807-2026/pdf"
+        },
+        "pdfs": {
+          "ENG": "https://ted.europa.eu/en/notice/820807-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/820807-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Норвегия – Чакъл, пясък, натрошен камък и други инертни материали – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "ces": "Norsko – Kamenivo, písky a štěrkopísky, drcené kamenivo a jiná plniva do betonu – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "dan": "Norge – Grus, sand, knuste sten og skærver/tilslagsmaterialer – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "deu": "Norwegen – Kies, Sand, Schotter und Aggregate – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "ell": "Νορβηγία – Αμμοχάλικο, άμμος, λιθοτρίμματα και αδρανή υλικά – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "eng": "Norway – Gravel, sand, crushed stone and aggregates – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "est": "Norra – Kruus, liiv, purustatud kivi ja killustik – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "fin": "Norja – Sora, hiekka, sepeli ja muut kiviainekset – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "fra": "Norvège – Gravier, sable, pierre concassée et agrégats – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "gle": "An Iorua – Gravel, sand, crushed stone and aggregates – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "hrv": "Norveška – Šljunak, pijesak, drobljeni kamen i agregati – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "hun": "Norvégia – Kavics, homok, zúzott kő és aggregátum – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "ita": "Norvegia – Ghiaia, sabbia, pietrisco ed aggregati – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "lav": "Norvēģija – Grants, smilts, akmens šķembas un to masa – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "lit": "Norvegija – Žvyras, smėlis, skaldyti akmenys ir užpildai – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "mlt": "In-Norveġja – Xaħx, ramel, ġebel misħuq u aggregat – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "nld": "Noorwegen – Grind, zand, steenslag en aggregaten – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "pol": "Norwegia – Żwir, piasek, kamień kruszony i kruszywa – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "por": "Noruega – Saibro, areia, brita e agregados – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "ron": "Norvegia – Pietriş, nisip, piatră concasată şi agregate – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "slk": "Nórsko – Štrk, piesok, drvený kameň a štrkopiesky (do betónu) – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "slv": "Norveška – Gramoz, pesek, drobljen kamen in agregati – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "spa": "Noruega – Grava, arena, piedras machacadas y agregados – Procurement of assorted matter and the receipt of matter for landfill second time publication.",
+        "swe": "Norge – Grus, sand, krossad sten och ballast – Procurement of assorted matter and the receipt of matter for landfill second time publication."
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-26+01:00",
+      "publication-number": "820807-2026"
+    },
+    {
+      "buyer-country": [
+        "SWE"
+      ],
+      "buyer-name": {
+        "swe": [
+          "Sjöfartsverket"
+        ]
+      },
+      "classification-cpv": [
+        "09134200",
+        "09134100",
+        "09134200",
+        "09134100"
+      ],
+      "description-lot": {
+        "swe": [
+          "Drivmedel till isbrytare Ex-pipe"
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/820585-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/820585-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/820585-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/820585-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/820585-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/820585-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/820585-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/820585-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/820585-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/820585-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/820585-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/820585-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/820585-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/820585-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/820585-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/820585-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/820585-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/820585-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/820585-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/820585-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/820585-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/820585-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/820585-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/820585-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/820585-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/820585-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/820585-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/820585-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/820585-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/820585-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/820585-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/820585-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/820585-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/820585-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/820585-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/820585-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/820585-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/820585-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/820585-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/820585-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/820585-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/820585-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/820585-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/820585-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/820585-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/820585-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/820585-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/820585-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/820585-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/820585-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/820585-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/820585-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/820585-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/820585-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/820585-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/820585-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/820585-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/820585-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/820585-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/820585-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/820585-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/820585-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/820585-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/820585-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/820585-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/820585-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/820585-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/820585-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/820585-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/820585-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/820585-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/820585-2026/pdf"
+        },
+        "pdfs": {
+          "SWE": "https://ted.europa.eu/sv/notice/820585-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/820585-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Швeция – Дизелово гориво – Drivmedel isbrytare Ex-pipe",
+        "ces": "Švédsko – Nafta – Drivmedel isbrytare Ex-pipe",
+        "dan": "Sverige – Dieselbrændstof – Drivmedel isbrytare Ex-pipe",
+        "deu": "Schweden – Dieselkraftstoff – Drivmedel isbrytare Ex-pipe",
+        "ell": "Σουηδία – Καύσιμο πετρελαιοκινητήρων ντίζελ – Drivmedel isbrytare Ex-pipe",
+        "eng": "Sweden – Diesel fuel – Drivmedel isbrytare Ex-pipe",
+        "est": "Rootsi – Diislikütus – Drivmedel isbrytare Ex-pipe",
+        "fin": "Ruotsi – Dieselpolttoaine – Drivmedel isbrytare Ex-pipe",
+        "fra": "Suède – Carburant diesel – Drivmedel isbrytare Ex-pipe",
+        "gle": "An tSualainn – Diesel fuel – Drivmedel isbrytare Ex-pipe",
+        "hrv": "Švedska – Dizelsko gorivo – Drivmedel isbrytare Ex-pipe",
+        "hun": "Svédország – Dízelüzemanyag – Drivmedel isbrytare Ex-pipe",
+        "ita": "Svezia – Combustibile diesel – Drivmedel isbrytare Ex-pipe",
+        "lav": "Zviedrija – Dīzeļdegviela – Drivmedel isbrytare Ex-pipe",
+        "lit": "Švedija – Dyzelinis kuras – Drivmedel isbrytare Ex-pipe",
+        "mlt": "L-Iżvezja – Diesel karburanti – Drivmedel isbrytare Ex-pipe",
+        "nld": "Zweden – Dieselbrandstof – Drivmedel isbrytare Ex-pipe",
+        "pol": "Szwecja – Paliwo diesla – Drivmedel isbrytare Ex-pipe",
+        "por": "Suécia – Combustível para motores a diesel – Drivmedel isbrytare Ex-pipe",
+        "ron": "Suedia – Motorină – Drivmedel isbrytare Ex-pipe",
+        "slk": "Švédsko – Naftové palivo – Drivmedel isbrytare Ex-pipe",
+        "slv": "Švedska – Dizelsko gorivo – Drivmedel isbrytare Ex-pipe",
+        "spa": "Suecia – Combustible para motores diésel – Drivmedel isbrytare Ex-pipe",
+        "swe": "Sverige – Dieselbränsle – Drivmedel isbrytare Ex-pipe"
+      },
+      "notice-type": "can-standard",
+      "publication-date": "2026-11-26+01:00",
+      "publication-number": "820585-2026"
+    }
+  ],
+  "timedOut": false,
+  "totalNoticeCount": 367
+}

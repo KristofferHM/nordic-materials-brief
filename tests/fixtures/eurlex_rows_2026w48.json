@@ -1,0 +1,878 @@
+{
+  "head": {
+    "link": [],
+    "vars": [
+      "work",
+      "celex",
+      "date",
+      "type"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32014L0021R(02)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "L"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/1e45c376-e6df-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32014R1286R(09)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/1e282955-e6df-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32020L0177R(05)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "L"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/78a25ada-e6de-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32021R2259R(01)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/782a6bb9-e6de-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2600"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/712fdd11-e7a8-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2605"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/efcb32c1-e72a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2607"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/c5d313b4-e7a9-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2615"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/08349999-e7a9-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2619"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/22ed12c4-e7a8-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2621"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/c0813ae3-e7a9-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2623"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/003e57d6-e871-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2633"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/bb75d73e-e7a8-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026M12666"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "M"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/61a1dcb3-e9a1-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2614"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d51b32b7-e7a7-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2616"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/f7202e93-e72a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2635"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-23"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/f1b814ce-e870-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32024R0404R(04)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-24"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/b9e8f5ac-e7a8-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2642"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-24"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/69555efd-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R0382R(05)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-24"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/58088b35-e7a9-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2228R(01)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-24"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d37bda96-e7a7-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "31998L0056R(02)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "L"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/f9d9fd92-e870-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2602"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/7480de45-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2622"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/6b637180-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2637"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/16e076b8-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026L2610"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "L"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/8bf819e3-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2593"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/18b4736a-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2626"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/60f2418d-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2632"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/ac2003a6-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026R2636"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-25"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/5db0d229-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32013R0472R(03)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-26"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/18badc0b-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32025R1190R(02)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-26"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/2cce2f2b-e963-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2611"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-26"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/68fba63c-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026H06308"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-26"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "H"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d2695847-ea48-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026H06309"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-26"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "H"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d2117446-ea48-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026H06310"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-26"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "H"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d70ffcf9-ea48-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32023R0956R(05)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-27"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/25a0745e-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32024D1455R(01)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-27"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/da8bdf95-ea02-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32024D2840R(01)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-27"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d3e4afed-ea02-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32024L0782R(01)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-27"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "L"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/28b359af-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32025R0040R(08)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-27"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "R"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/da39a0e4-ea02-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "celex": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "32026D2296R(01)"
+        },
+        "date": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#date",
+          "type": "literal",
+          "value": "2026-11-27"
+        },
+        "type": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "type": "literal",
+          "value": "D"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/29215dc0-ea03-11f1-b745-01aa75ed71a1"
+        }
+      }
+    ],
+    "distinct": false,
+    "ordered": true
+  }
+}

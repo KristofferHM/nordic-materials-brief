@@ -1,0 +1,33 @@
+{
+  "_fixture_note": "Shape fixture for the Doffin public v2 summary endpoint. Item field names follow the documented public shape (id, heading, summary, publicationDate, cpvCodes, url); the envelope uses 'hits' + 'totalCount'. NOT a byte-for-byte recorded response - no Doffin subscription key was available when this collector was built. Replace with a recorded response after adding DOFFIN_AZURE_KEY.",
+  "totalCount": 3,
+  "page": 1,
+  "size": 100,
+  "hits": [
+    {
+      "id": "2026-104857",
+      "heading": "Rammeavtale - levering av aluminiumsprofiler til bygg",
+      "summary": "Oppdragsgiver skal inngå rammeavtale om levering av ekstruderte aluminiumsprofiler, inkludert overflatebehandling, for byggeprosjekter i Viken.",
+      "publicationDate": "2026-11-24T08:12:00Z",
+      "cpvCodes": ["14710000", "44170000"],
+      "buyerName": "Eksempel Kommune",
+      "url": "https://www.doffin.no/notices/2026-104857"
+    },
+    {
+      "id": "2026-104902",
+      "heading": "Kunngjøring av konkurranse - katalysatorer for testlaboratorium",
+      "summary": "Anskaffelse av katalysatormaterialer og referansematerialer for laboratoriet.",
+      "publicationDate": "2026-11-26T11:45:00+01:00",
+      "cpvCodes": ["24300000"],
+      "buyerName": "Eksempel Forskningsinstitutt"
+    },
+    {
+      "id": "2026-104930",
+      "heading": "Tildeling - vedlikehold av produksjonslinje for polymerkomponenter",
+      "summary": "Tildelingskunngjøring for serviceavtale på ekstruderingslinje.",
+      "publicationDate": "2026-11-27T14:02:00+01:00",
+      "cpvCodes": ["42100000"],
+      "buyerName": "Eksempel Industri AS"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "head": {
+    "link": [],
+    "vars": [
+      "work",
+      "title"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Implementing Regulation (EU) 2026/2635 of 23 November 2026 amending Annexes I and II to Implementing Regulation (EU) 2023/594 laying down special disease control measures for African swine fever",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/f1b814ce-e870-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Implementing Decision (EU) 2026/2623 of 23 November 2026 amending Implementing Decision (EU) 2026/919 approving assistance to Ukraine in implementing the Ukrainian Financing Strategy",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/003e57d6-e871-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Regulation (EU) 2026/2593 of 25 November 2026 amending Annex XVII to Regulation (EC) No 1907/2006 of the European Parliament and the Council as regards creosote and creosote-related substances",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/18b4736a-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Implementing Decision (EU) 2026/2637 of 25 November 2026 amending the Annex to Implementing Decision (EU) 2023/2447 concerning emergency measures in relation to outbreaks of highly pathogenic avian influenza in certain Member States (notified under document C(2026) 8666)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/16e076b8-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Implementing Regulation (EU) 2026/2626 of 25 November 2026 cancelling the Union authorisation for the single biocidal product Septihol IPA products in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council and repealing Commission Implementing Regulation (EU) 2025/1876",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/60f2418d-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Implementing Regulation (EU) 2026/2636 of 25 November 2026 correcting Implementing Regulation (EU) 2025/2347 on the fees and charges levied by the European Union Aviation Safety Agency",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/5db0d229-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (CFSP) 2026/2622 of 25 November 2026 amending Decision 2014/512/CFSP concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/6b637180-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Regulation (EU) 2026/2632 of 25 November 2026 amending Regulation (EU) No 833/2014 concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/ac2003a6-e93a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Corrigendum to Commission Delegated Regulation (EU) 2025/1190 of 13 February 2025 supplementing Regulation (EU) 2022/2554 of the European Parliament and of the Council with regard to regulatory technical standards specifying the criteria used for identifying financial entities required to perform threat-led penetration testing, the requirements and standards governing the use of internal testers, the requirements in relation to the scope, testing methodology and approach for each phase of the testing, results, closure and remediation stages and the type of supervisory and other relevant cooperation needed for the implementation of TLPT and for the facilitation of mutual recognition (OJ L, 2025/1190, 18.6.2025)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/2cce2f2b-e963-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Decision of 23/11/2026 declaring a concentration to be compatible with the common market (Case No COMP/M.12666 - APOLLO FUNDS / MCP FUND V / ONE CALL) according to Council Regulation (EC) No 139/2004 (Only the English text is authentic)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/61a1dcb3-e9a1-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (CFSP) 2026/2605 of 23 November 2026 amending Decision (CFSP) 2026/455 on restrictive measures to combat terrorism",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/efcb32c1-e72a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Implementing Regulation (EU) 2026/2616 of 23 November 2026 implementing Regulation (EC) No 2580/2001 on specific restrictive measures directed against certain persons and entities with a view to combating terrorism",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/f7202e93-e72a-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Implementing Regulation (EU) 2026/2614 of 23 November 2026 imposing a provisional safeguard measure with regard to imports of certain new hybrid vehicles designed for the transport of persons",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d51b32b7-e7a7-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (CFSP) 2026/2619 of 23 November 2026 in support of enhancing the operational effectiveness of the Organisation for the Prohibition of Chemical Weapons (OPCW)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/22ed12c4-e7a8-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (CFSP) 2026/2600 of 23 November 2026 amending Decision (CFSP) 2021/1143 on a European Union Military Assistance Mission in Mozambique (EUMAM Mozambique)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/712fdd11-e7a8-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (CFSP) 2026/2633 of 23 November 2026 amending Decision (CFSP) 2024/1472 on a European Union Diplomatic Academy",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/bb75d73e-e7a8-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (CFSP) 2026/2615 of 23 November 2026 on Union support for the activities of the Preparatory Commission for the Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO) in order to strengthen its monitoring and verification capabilities",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/08349999-e7a9-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (CFSP) 2026/2621 of 23 November 2026 amending Decision (CFSP) 2019/1894 concerning restrictive measures in view of Türkiye’s unauthorised drilling activities in the Eastern Mediterranean",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/c0813ae3-e7a9-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Decision (EU, Euratom) 2026/2607 of 23 November 2026 amending the Council’s Rules of Procedure",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/c5d313b4-e7a9-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Political and Security Committee Decision (CFSP) 2026/2642 of 24 November 2026 on the reconfirmation of the authorisation of the European Union military operation in the Mediterranean (EUNAVFOR MED IRINI) (EUNAVFOR MED IRINI/5/2026)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/69555efd-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Implementing Decision (EU) 2026/2611 of 26 November 2026 amending Implementing Decision (EU) 2024/2944 as regards harmonised standards for domestic cooking appliances burning gas and automatic shut-off valves for gas burners and gas appliances, drafted in support of Regulation (EU) 2016/426 of the European Parliament and of the Council",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/68fba63c-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Commission Implementing Decision (EU) 2026/2602 of 25 November 2026 renewing the authorisation for placing on the market of products containing, consisting of or produced from genetically modified soybean MON 87769 pursuant to Regulation (EC) No 1829/2003 of the European Parliament and of the Council (notified under document C(2026) 8329)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/7480de45-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Directive (EU) 2026/2610 of the European Parliament and of the Council of 25 November 2026 amending Directive 1999/62/EC as regards the variation of charges for heavy-duty vehicles based on their CO2 emissions and to clarify and simplify certain provisions (Text with EEA relevance)",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/8bf819e3-ea03-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Recommendation of 26 November 2026 on the appointment of a member of the Executive Board of the European Central Bank",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d2695847-ea48-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Recommendation of 26 November 2026 on the appointment of a member of the Executive Board of the European Central Bank",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d2117446-ea48-11f1-b745-01aa75ed71a1"
+        }
+      },
+      {
+        "title": {
+          "type": "literal",
+          "value": "Council Recommendation of 26 November 2026 on the appointment of the President of the European Central Bank",
+          "xml:lang": "en"
+        },
+        "work": {
+          "type": "uri",
+          "value": "http://publications.europa.eu/resource/cellar/d70ffcf9-ea48-11f1-b745-01aa75ed71a1"
+        }
+      }
+    ],
+    "distinct": false,
+    "ordered": true
+  }
+}

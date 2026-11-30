@@ -1,0 +1,717 @@
+{
+  "iterationNextToken": "AAABoinJBDoAHehb7blnmLbJj9U+VlAjaZyztuFGzp70jjEekcwbMjdxbzHy02Ot9KOeEQGKQu/m7tMifnJYCPMUl8vJ40CxRDQBjQYNwsVDnsAovGzC",
+  "notices": [
+    {
+      "buyer-country": [
+        "FIN",
+        "FIN"
+      ],
+      "buyer-name": {
+        "fin": [
+          "Senaatti-kiinteistöt",
+          "Puolustuskiinteistöt"
+        ]
+      },
+      "classification-cpv": [
+        "14212400",
+        "14212400",
+        "14212400",
+        "14212400",
+        "14212400",
+        "14212400"
+      ],
+      "description-lot": {
+        "fin": [
+          "Toimitusosoite: Koivujärvi, 72400 Pielavesi. Osa-alueeseen sisältyy pohjavesialueita. Toimintasäde 80 km. Osa-alueen rajat ilmenevät puitesopimusmallin liitteenä olevasta 1 \"Hankinnan kohteen kuvaus\" -liitteestä. Osa-alueelle haetaan yhtä (1) toimittajaa",
+          "Toimitusosoite: Siltasalmentie 453, 70900 Toivala. Osa-alueeseen sisältyy pohjavesialueita. Toimintasäde 70 km. Osa-alueen rajat ilmenevät puitesopimusmallin liitteenä olevasta 1 \"Hankinnan kohteen kuvaus\" -liitteestä. Osa-alueelle haetaan kahta (2) toimittajaa",
+          "Toimitusosoitteet: Lavolankatu 1, 53600 Lappeenranta, Rantatie 125, 54920 Taipalsaari ja Tuohikotintie 2090, 54770 Heitunlahti. Osa-alueeseen sisältyy pohjavesialueita. Toimintasäde 60 km. Osa-alueen rajat ilmenevät puitesopimusmallin liitteenä olevasta 1 \"Hankinnan kohteen kuvaus\" -liitteestä. Osa-alueelle haetaan kahta (2) toimittajaa",
+          "Toimitusosoitteet: toimitusosoitteet: Aarnikotkantie 1, 45410 Utti, Uusikylä, Kuivannontie 294, 16280 Kuivanto ja Varuskuntatie 230, 46140 Vekaranjärvi. Osa-alueeseen sisältyy pohjavesialueita. Toimintasäde 60 km. Osa-alueen rajat ilmenevät puitesopimusmallin liitteenä olevasta 1 \"Hankinnan kohteen kuvaus\" -liitteestä. Osa-alueelle haetaan kolmea (3) toimittajaa",
+          "Toimitusosoitteet: Kadettikoulunkatu 6, 49400 Hamina ja Museotie 318, 49400 Hamina. Osa-alueeseen sisältyy pohjavesialueita. Toimintasäde 40 km. Osa-alueen rajat ilmenevät puitesopimusmallin liitteenä olevasta 1 \"Hankinnan kohteen kuvaus\" -liitteestä. Osa-alueelle haetaan kahta (2) toimittajaa"
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/824980-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/824980-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/824980-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/824980-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/824980-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/824980-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/824980-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/824980-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/824980-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/824980-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/824980-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/824980-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/824980-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/824980-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/824980-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/824980-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/824980-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/824980-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/824980-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/824980-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/824980-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/824980-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/824980-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/824980-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/824980-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/824980-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/824980-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/824980-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/824980-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/824980-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/824980-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/824980-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/824980-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/824980-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/824980-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/824980-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/824980-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/824980-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/824980-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/824980-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/824980-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/824980-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/824980-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/824980-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/824980-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/824980-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/824980-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/824980-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/824980-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/824980-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/824980-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/824980-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/824980-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/824980-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/824980-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/824980-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/824980-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/824980-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/824980-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/824980-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/824980-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/824980-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/824980-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/824980-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/824980-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/824980-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/824980-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/824980-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/824980-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/824980-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/824980-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/824980-2026/pdf"
+        },
+        "pdfs": {
+          "FIN": "https://ted.europa.eu/fi/notice/824980-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/824980-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Финлaндия – Пръст – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "ces": "Finsko – Zemina – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "dan": "Finland – Jord – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "deu": "Finnland – Boden – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "ell": "Φινλανδία – Χώμα – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "eng": "Finland – Soil – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "est": "Soome – Pinnas – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "fin": "Suomi – Maa-ainekset – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "fra": "Finlande – Terre – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "gle": "An Fhionlainn – Soil – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "hrv": "Finska – Zemlja – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "hun": "Finnország – Talaj (külszíni kőzet) – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "ita": "Finlandia – Terra – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "lav": "Somija – Augsne – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "lit": "Suomija – Dirvožemis – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "mlt": "Il-Finlandja – Ħamrija – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "nld": "Finland – Grond – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "pol": "Finlandia – Gleby – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "por": "Finlândia – Terra – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "ron": "Finlanda – Pământ – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "slk": "Fínsko – Pôda – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "slv": "Finska – Zemljina – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "spa": "Finlandia – Suelo – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset",
+        "swe": "Finland – Jord – Puolustuskiinteistöjen Itä-Suomen palvelualueen maa-ainekset"
+      },
+      "notice-type": "can-standard",
+      "publication-date": "2026-11-27+01:00",
+      "publication-number": "824980-2026"
+    },
+    {
+      "buyer-country": [
+        "FIN"
+      ],
+      "buyer-name": {
+        "fin": [
+          "Keski-Uudenmaan hyvinvointialue"
+        ]
+      },
+      "classification-cpv": [
+        "90500000",
+        "90500000",
+        "90500000"
+      ],
+      "description-lot": {
+        "fin": [
+          "Arviomäärä noin 3000-4000 kg /vuosi. Tyhjennysten tilaukset tehdään yksiköstä tarpeen mukaan. Arviotarve on noin kerran kuukaudessa. Kohteet löytyvät tarjouspyynnön liitteestä 1.",
+          "Arviomäärä 10-20 tn/vuosi. Tyhjennysten tilaukset tehdään yksiköstä tarpeen mukaan. Arviotarve on noin kerran kuukaudessa. Kohteet löytyvät tarjouspyynnön liitteestä 2."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/827016-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/827016-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/827016-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/827016-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/827016-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/827016-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/827016-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/827016-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/827016-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/827016-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/827016-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/827016-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/827016-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/827016-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/827016-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/827016-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/827016-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/827016-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/827016-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/827016-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/827016-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/827016-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/827016-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/827016-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/827016-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/827016-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/827016-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/827016-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/827016-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/827016-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/827016-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/827016-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/827016-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/827016-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/827016-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/827016-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/827016-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/827016-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/827016-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/827016-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/827016-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/827016-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/827016-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/827016-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/827016-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/827016-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/827016-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/827016-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/827016-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/827016-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/827016-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/827016-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/827016-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/827016-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/827016-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/827016-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/827016-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/827016-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/827016-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/827016-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/827016-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/827016-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/827016-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/827016-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/827016-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/827016-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/827016-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/827016-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/827016-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/827016-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/827016-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/827016-2026/pdf"
+        },
+        "pdfs": {
+          "FIN": "https://ted.europa.eu/fi/notice/827016-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/827016-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Финлaндия – Услуги, свързани с битови остатъци и отпадъци – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "ces": "Finsko – Služby související s likvidací odpadů a odpady – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "dan": "Finland – Tjenesteydelser i forbindelse med affald – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "deu": "Finnland – Dienstleistungen im Zusammenhang mit Siedlungs- und anderen Abfällen – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "ell": "Φινλανδία – Υπηρεσίες σχετιζόμενες με απορρίμματα και απόβλητα – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "eng": "Finland – Refuse and waste related services – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "est": "Soome – Prügi ja jäätmetega seotud teenused – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "fin": "Suomi – Jätteisiin liittyvät palvelut – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "fra": "Finlande – Services liés aux déchets et aux ordures – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "gle": "An Fhionlainn – Refuse and waste related services – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "hrv": "Finska – Usluge u vezi s otpacima i otpadom – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "hun": "Finnország – Hulladékkal és szeméttel kapcsolatos szolgáltatások – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "ita": "Finlandia – Servizi connessi ai rifiuti urbani e domestici – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "lav": "Somija – Ar atkritumiem saistīti pakalpojumi – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "lit": "Suomija – Su atliekomis susijusios paslaugos – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "mlt": "Il-Finlandja – Servizzi marbuta maż-żibel u l-iskart – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "nld": "Finland – Diensten op het gebied van vuilnis en afval – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "pol": "Finlandia – Usługi związane z odpadami – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "por": "Finlândia – Serviços relativos a resíduos e lixos – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "ron": "Finlanda – Servicii privind deşeurile menajere şi deşeurile – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "slk": "Fínsko – Služby súvisiace s likvidáciou odpadu a odpadom – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "slv": "Finska – Storitve v zvezi z odpadki – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "spa": "Finlandia – Servicios relacionados con desperdicios y residuos – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet",
+        "swe": "Finland – Avfallstjänster – Lääke- ja särmäisjäte sekä tietosuoja- ja tietoturvajätteet"
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-27+01:00",
+      "publication-number": "827016-2026"
+    },
+    {
+      "buyer-country": [
+        "SWE"
+      ],
+      "buyer-name": {
+        "swe": [
+          "Region Västmanland"
+        ]
+      },
+      "classification-cpv": [
+        "77314000",
+        "90612000",
+        "90620000",
+        "77314000",
+        "90612000",
+        "90620000"
+      ],
+      "description-lot": {
+        "swe": [
+          "Denna upphandling omfattar barmarkskötsel, snöröjning, halkbekämpning och sandupptagning för förvaltningsobjekten nedan: Geografiskt område 1 - Västerås Sjukhus: Förvaltningsobjekt: Västmanlands sjukhus Västerås. Geografiskt område 2 – Västerås ytterområden Förvaltningsobjekt: Herrgärdets vårdcentral, Lövhaga, Eriksborg, Skultuna vårdcentral och Hallstahammar vårdcentral."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/827004-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/827004-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/827004-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/827004-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/827004-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/827004-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/827004-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/827004-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/827004-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/827004-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/827004-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/827004-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/827004-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/827004-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/827004-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/827004-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/827004-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/827004-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/827004-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/827004-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/827004-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/827004-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/827004-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/827004-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/827004-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/827004-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/827004-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/827004-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/827004-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/827004-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/827004-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/827004-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/827004-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/827004-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/827004-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/827004-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/827004-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/827004-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/827004-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/827004-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/827004-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/827004-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/827004-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/827004-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/827004-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/827004-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/827004-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/827004-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/827004-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/827004-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/827004-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/827004-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/827004-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/827004-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/827004-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/827004-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/827004-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/827004-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/827004-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/827004-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/827004-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/827004-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/827004-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/827004-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/827004-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/827004-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/827004-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/827004-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/827004-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/827004-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/827004-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/827004-2026/pdf"
+        },
+        "pdfs": {
+          "SWE": "https://ted.europa.eu/sv/notice/827004-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/827004-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Швeция – Услуги по поддържане на други зелени площи – Markskötsel, Västerås",
+        "ces": "Švédsko – Služby při údržbě pozemků – Markskötsel, Västerås",
+        "dan": "Sverige – Vedligeholdelse af arealer – Markskötsel, Västerås",
+        "deu": "Schweden – Grundstückspflege – Markskötsel, Västerås",
+        "ell": "Σουηδία – Υπηρεσίες συντήρησης οικοπέδων – Markskötsel, Västerås",
+        "eng": "Sweden – Grounds maintenance services – Markskötsel, Västerås",
+        "est": "Rootsi – Maa-alade hooldusteenused – Markskötsel, Västerås",
+        "fin": "Ruotsi – Maa-alueiden hoito – Markskötsel, Västerås",
+        "fra": "Suède – Services d'entretien de terrains – Markskötsel, Västerås",
+        "gle": "An tSualainn – Grounds maintenance services – Markskötsel, Västerås",
+        "hrv": "Švedska – Usluge održavanja terena – Markskötsel, Västerås",
+        "hun": "Svédország – Rétfenntartási szolgáltatások – Markskötsel, Västerås",
+        "ita": "Svezia – Servizi di manutenzione terreni – Markskötsel, Västerås",
+        "lav": "Zviedrija – Laukumu kopšanas pakalpojumi – Markskötsel, Västerås",
+        "lit": "Švedija – Aikštelių priežiūros paslaugos – Markskötsel, Västerås",
+        "mlt": "L-Iżvezja – Servizzi tal-manutenzjoni ta' l-artijiet – Markskötsel, Västerås",
+        "nld": "Zweden – Onderhoud van terreinen – Markskötsel, Västerås",
+        "pol": "Szwecja – Usługi utrzymania gruntów – Markskötsel, Västerås",
+        "por": "Suécia – Serviços de manutenção de terrenos – Markskötsel, Västerås",
+        "ron": "Suedia – Servicii de întreţinere a terenurilor – Markskötsel, Västerås",
+        "slk": "Švédsko – Údržba pozemkov – Markskötsel, Västerås",
+        "slv": "Švedska – Storitve vzdrževanja zemljišč – Markskötsel, Västerås",
+        "spa": "Suecia – Servicios de mantenimiento de terrenos – Markskötsel, Västerås",
+        "swe": "Sverige – Markskötsel – Markskötsel, Västerås"
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-27+01:00",
+      "publication-number": "827004-2026"
+    },
+    {
+      "buyer-country": [
+        "SWE"
+      ],
+      "buyer-name": {
+        "swe": [
+          "Bodens kommun"
+        ]
+      },
+      "classification-cpv": [
+        "24962000",
+        "24000000",
+        "24950000",
+        "24958200",
+        "24960000",
+        "90000000",
+        "90420000",
+        "24962000",
+        "24000000",
+        "24950000",
+        "24958200",
+        "24960000",
+        "90000000",
+        "90420000"
+      ],
+      "description-lot": {
+        "swe": [
+          "Denna upphandling avser ramavtal gällande fällnings- och flockningskemikalien KEMIRA PAX XL-100 (polyaluminiumklorid) 9,3 % eller likvärdigt till vatten och avloppsreningsverk i Bodens kommun."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/827289-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/827289-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/827289-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/827289-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/827289-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/827289-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/827289-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/827289-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/827289-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/827289-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/827289-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/827289-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/827289-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/827289-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/827289-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/827289-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/827289-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/827289-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/827289-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/827289-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/827289-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/827289-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/827289-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/827289-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/827289-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/827289-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/827289-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/827289-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/827289-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/827289-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/827289-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/827289-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/827289-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/827289-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/827289-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/827289-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/827289-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/827289-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/827289-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/827289-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/827289-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/827289-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/827289-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/827289-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/827289-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/827289-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/827289-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/827289-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/827289-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/827289-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/827289-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/827289-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/827289-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/827289-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/827289-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/827289-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/827289-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/827289-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/827289-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/827289-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/827289-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/827289-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/827289-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/827289-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/827289-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/827289-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/827289-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/827289-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/827289-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/827289-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/827289-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/827289-2026/pdf"
+        },
+        "pdfs": {
+          "SWE": "https://ted.europa.eu/sv/notice/827289-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/827289-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Швeция – Химически продукти, използвани за обработка на вода – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "ces": "Švédsko – Chemické látky na úpravu vody – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "dan": "Sverige – Kemikalier til vandbehandling – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "deu": "Schweden – Chemikalien für die Wasseraufbereitung – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "ell": "Σουηδία – Χημικά επεξεργασίας νερού – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "eng": "Sweden – Water-treatment chemicals – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "est": "Rootsi – Veetöötluskemikaalid – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "fin": "Ruotsi – Vedenkäsittelykemikaalit – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "fra": "Suède – Produits chimiques utilisés pour le traitement de l'eau – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "gle": "An tSualainn – Water-treatment chemicals – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "hrv": "Švedska – Kemikalije za obradu vode – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "hun": "Svédország – Vízkezelő szerek (víztisztító és vízlágyító szerek) – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "ita": "Svezia – Prodotti chimici per il trattamento dell'acqua – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "lav": "Zviedrija – Ķīmiskās vielas ūdens attīrīšanai – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "lit": "Švedija – Vandens valymo chemikalai – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "mlt": "L-Iżvezja – Kimiċi għat-trattament ta' l-ilma – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "nld": "Zweden – Chemicaliën voor waterbehandeling – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "pol": "Szwecja – Chemikalia do uzdatniania wody – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "por": "Suécia – Produtos químicos para tratamento da água – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "ron": "Suedia – Produse chimice pentru tratarea apei – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "slk": "Švédsko – Chemikálie na úpravu vody – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "slv": "Švedska – Kemikalije za pripravo vode – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "spa": "Suecia – Productos químicos para tratamiento del agua – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk",
+        "swe": "Sverige – Vattenreningskemikalier – Fällnings- och flockningskemikalier till vatten och avloppsreningsverk"
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-27+01:00",
+      "publication-number": "827289-2026"
+    },
+    {
+      "buyer-country": [
+        "NOR"
+      ],
+      "buyer-name": {
+        "eng": [
+          "Bybanen AS"
+        ]
+      },
+      "classification-cpv": [
+        "90000000",
+        "41000000",
+        "50000000",
+        "50200000",
+        "50800000",
+        "90600000",
+        "90900000",
+        "90000000",
+        "41000000",
+        "50000000",
+        "50200000",
+        "50800000",
+        "90600000",
+        "90900000"
+      ],
+      "description-lot": {
+        "eng": [
+          "Bybanen AS intends to enter into a contract for the performance of inspections, as well as the emptying and cleaning of stormwater systems along the Bybanen infrastructure. The purpose of the procurement is to ensure prompt and efficient execution of the practical work of emptying and cleaning stormwater systems, as well as carrying out inspections. For further information about the procurement, please refer to the tender documents with appendices."
+        ]
+      },
+      "links": {
+        "html": {
+          "BUL": "https://ted.europa.eu/bg/notice/-/detail/827694-2026",
+          "CES": "https://ted.europa.eu/cs/notice/-/detail/827694-2026",
+          "DAN": "https://ted.europa.eu/da/notice/-/detail/827694-2026",
+          "DEU": "https://ted.europa.eu/de/notice/-/detail/827694-2026",
+          "ELL": "https://ted.europa.eu/el/notice/-/detail/827694-2026",
+          "ENG": "https://ted.europa.eu/en/notice/-/detail/827694-2026",
+          "EST": "https://ted.europa.eu/et/notice/-/detail/827694-2026",
+          "FIN": "https://ted.europa.eu/fi/notice/-/detail/827694-2026",
+          "FRA": "https://ted.europa.eu/fr/notice/-/detail/827694-2026",
+          "GLE": "https://ted.europa.eu/ga/notice/-/detail/827694-2026",
+          "HRV": "https://ted.europa.eu/hr/notice/-/detail/827694-2026",
+          "HUN": "https://ted.europa.eu/hu/notice/-/detail/827694-2026",
+          "ITA": "https://ted.europa.eu/it/notice/-/detail/827694-2026",
+          "LAV": "https://ted.europa.eu/lv/notice/-/detail/827694-2026",
+          "LIT": "https://ted.europa.eu/lt/notice/-/detail/827694-2026",
+          "MLT": "https://ted.europa.eu/mt/notice/-/detail/827694-2026",
+          "NLD": "https://ted.europa.eu/nl/notice/-/detail/827694-2026",
+          "POL": "https://ted.europa.eu/pl/notice/-/detail/827694-2026",
+          "POR": "https://ted.europa.eu/pt/notice/-/detail/827694-2026",
+          "RON": "https://ted.europa.eu/ro/notice/-/detail/827694-2026",
+          "SLK": "https://ted.europa.eu/sk/notice/-/detail/827694-2026",
+          "SLV": "https://ted.europa.eu/sl/notice/-/detail/827694-2026",
+          "SPA": "https://ted.europa.eu/es/notice/-/detail/827694-2026",
+          "SWE": "https://ted.europa.eu/sv/notice/-/detail/827694-2026"
+        },
+        "htmlDirect": {
+          "BUL": "https://ted.europa.eu/bg/notice/827694-2026/html",
+          "CES": "https://ted.europa.eu/cs/notice/827694-2026/html",
+          "DAN": "https://ted.europa.eu/da/notice/827694-2026/html",
+          "DEU": "https://ted.europa.eu/de/notice/827694-2026/html",
+          "ELL": "https://ted.europa.eu/el/notice/827694-2026/html",
+          "ENG": "https://ted.europa.eu/en/notice/827694-2026/html",
+          "EST": "https://ted.europa.eu/et/notice/827694-2026/html",
+          "FIN": "https://ted.europa.eu/fi/notice/827694-2026/html",
+          "FRA": "https://ted.europa.eu/fr/notice/827694-2026/html",
+          "GLE": "https://ted.europa.eu/ga/notice/827694-2026/html",
+          "HRV": "https://ted.europa.eu/hr/notice/827694-2026/html",
+          "HUN": "https://ted.europa.eu/hu/notice/827694-2026/html",
+          "ITA": "https://ted.europa.eu/it/notice/827694-2026/html",
+          "LAV": "https://ted.europa.eu/lv/notice/827694-2026/html",
+          "LIT": "https://ted.europa.eu/lt/notice/827694-2026/html",
+          "MLT": "https://ted.europa.eu/mt/notice/827694-2026/html",
+          "NLD": "https://ted.europa.eu/nl/notice/827694-2026/html",
+          "POL": "https://ted.europa.eu/pl/notice/827694-2026/html",
+          "POR": "https://ted.europa.eu/pt/notice/827694-2026/html",
+          "RON": "https://ted.europa.eu/ro/notice/827694-2026/html",
+          "SLK": "https://ted.europa.eu/sk/notice/827694-2026/html",
+          "SLV": "https://ted.europa.eu/sl/notice/827694-2026/html",
+          "SPA": "https://ted.europa.eu/es/notice/827694-2026/html",
+          "SWE": "https://ted.europa.eu/sv/notice/827694-2026/html"
+        },
+        "pdf": {
+          "BUL": "https://ted.europa.eu/bg/notice/827694-2026/pdf",
+          "CES": "https://ted.europa.eu/cs/notice/827694-2026/pdf",
+          "DAN": "https://ted.europa.eu/da/notice/827694-2026/pdf",
+          "DEU": "https://ted.europa.eu/de/notice/827694-2026/pdf",
+          "ELL": "https://ted.europa.eu/el/notice/827694-2026/pdf",
+          "ENG": "https://ted.europa.eu/en/notice/827694-2026/pdf",
+          "EST": "https://ted.europa.eu/et/notice/827694-2026/pdf",
+          "FIN": "https://ted.europa.eu/fi/notice/827694-2026/pdf",
+          "FRA": "https://ted.europa.eu/fr/notice/827694-2026/pdf",
+          "GLE": "https://ted.europa.eu/ga/notice/827694-2026/pdf",
+          "HRV": "https://ted.europa.eu/hr/notice/827694-2026/pdf",
+          "HUN": "https://ted.europa.eu/hu/notice/827694-2026/pdf",
+          "ITA": "https://ted.europa.eu/it/notice/827694-2026/pdf",
+          "LAV": "https://ted.europa.eu/lv/notice/827694-2026/pdf",
+          "LIT": "https://ted.europa.eu/lt/notice/827694-2026/pdf",
+          "MLT": "https://ted.europa.eu/mt/notice/827694-2026/pdf",
+          "NLD": "https://ted.europa.eu/nl/notice/827694-2026/pdf",
+          "POL": "https://ted.europa.eu/pl/notice/827694-2026/pdf",
+          "POR": "https://ted.europa.eu/pt/notice/827694-2026/pdf",
+          "RON": "https://ted.europa.eu/ro/notice/827694-2026/pdf",
+          "SLK": "https://ted.europa.eu/sk/notice/827694-2026/pdf",
+          "SLV": "https://ted.europa.eu/sl/notice/827694-2026/pdf",
+          "SPA": "https://ted.europa.eu/es/notice/827694-2026/pdf",
+          "SWE": "https://ted.europa.eu/sv/notice/827694-2026/pdf"
+        },
+        "pdfs": {
+          "ENG": "https://ted.europa.eu/en/notice/827694-2026/pdfs"
+        },
+        "xml": {
+          "MUL": "https://ted.europa.eu/en/notice/827694-2026/xml"
+        }
+      },
+      "notice-title": {
+        "bul": "Норвегия – Услуги, свързани с отпадъчните води, битовите отпадъци, чистотата и околната среда – Inspection and cleaning of stormwater systems",
+        "ces": "Norsko – Kanalizace, odstraňování odpadu, čištění a ekologické služby – Inspection and cleaning of stormwater systems",
+        "dan": "Norge – Tjenesteydelser i forbindelse med spildevand, affald, rengøring og miljøbeskyttelse – Inspection and cleaning of stormwater systems",
+        "deu": "Norwegen – Abwasser- und Abfallbeseitigungs-, Reinigungs- und Umweltschutzdienste – Inspection and cleaning of stormwater systems",
+        "ell": "Νορβηγία – Υπηρεσίες λυμάτων, απορριμμάτων, καθαρισμού και περιβαλλοντικές υπηρεσίες – Inspection and cleaning of stormwater systems",
+        "eng": "Norway – Sewage, refuse, cleaning and environmental services – Inspection and cleaning of stormwater systems",
+        "est": "Norra – Reovee- ja jäätmekõrvaldusteenused, puhastus- ja keskkonnateenused – Inspection and cleaning of stormwater systems",
+        "fin": "Norja – Viemäröinti-, jätehuolto- ja puhdistuspalvelut, ympäristöön liittyvät palvelut – Inspection and cleaning of stormwater systems",
+        "fra": "Norvège – Services d'évacuation des eaux usées et d'élimination des déchets, services d'hygiénisation et services relatifs à l'environnement – Inspection and cleaning of stormwater systems",
+        "gle": "An Iorua – Sewage, refuse, cleaning and environmental services – Inspection and cleaning of stormwater systems",
+        "hrv": "Norveška – Usluge u području otpadnih voda, otpada, čišćenja i okoliša – Inspection and cleaning of stormwater systems",
+        "hun": "Norvégia – Szennyvíz- és hulladéktisztítási és környezetvédelmi szolgáltatások – Inspection and cleaning of stormwater systems",
+        "ita": "Norvegia – Servizi fognari, di raccolta dei rifiuti, di pulizia e ambientali – Inspection and cleaning of stormwater systems",
+        "lav": "Norvēģija – Notekūdeņu, atkritumu, tīrīšanas un vides pakalpojumi – Inspection and cleaning of stormwater systems",
+        "lit": "Norvegija – Nuotekų ir atliekų šalinimo paslaugos, valymo ir aplinkosaugos paslaugos – Inspection and cleaning of stormwater systems",
+        "mlt": "In-Norveġja – Servizzi ta' drenaġġ, skart, tindif u ambjentali – Inspection and cleaning of stormwater systems",
+        "nld": "Noorwegen – Diensten inzake afvalwater, afval, reiniging en milieu – Inspection and cleaning of stormwater systems",
+        "pol": "Norwegia – Usługi odbioru ścieków, usuwania odpadów, czyszczenia/sprzątania i usługi ekologiczne – Inspection and cleaning of stormwater systems",
+        "por": "Noruega – Serviços relativos a águas residuais, resíduos, limpeza e ambiente – Inspection and cleaning of stormwater systems",
+        "ron": "Norvegia – Servicii de evacuare a apelor reziduale, de eliminare a deşeurilor, de igienizare şi servicii privind mediul – Inspection and cleaning of stormwater systems",
+        "slk": "Nórsko – Kanalizačné služby, služby na odstraňovanie odpadu, čistenie a environmentálne služby – Inspection and cleaning of stormwater systems",
+        "slv": "Norveška – Storitve v zvezi z odplakami, odpadki, čiščenjem in okoljem – Inspection and cleaning of stormwater systems",
+        "spa": "Noruega – Servicios de alcantarillado, basura, limpieza y medio ambiente – Inspection and cleaning of stormwater systems",
+        "swe": "Norge – Avlopps- och avfallshantering, sanering och miljötjänster – Inspection and cleaning of stormwater systems"
+      },
+      "notice-type": "cn-standard",
+      "publication-date": "2026-11-27+01:00",
+      "publication-number": "827694-2026"
+    }
+  ],
+  "timedOut": false,
+  "totalNoticeCount": 367
+}
