@@ -11,9 +11,15 @@ Companion documents, all in `docs/`:
 |---|---|---|
 | `editorial-policy.md` | the rules in prose, P-1…P-14, and the canonical disclosure | any question of *whether* something is allowed |
 | `lint-rules.md` | the 22 machine rules, R-01…R-22, their detectors and exit codes | a lint violation fires |
-| `commercial-plan.md` | pricing, verified-subscriber definition, kill test, ledger schema | anything commercial, and every Wednesday |
-| `issue-ledger.csv` | the 21-column ledger, one row per sent issue | every Wednesday, after the send |
+| `commercial-plan.md` | pricing, verified-subscriber definition, kill test, ledger schema — **private repository** | anything commercial, and every Wednesday |
+| `issue-ledger.csv` | the 21-column ledger, one row per sent issue — **private repository** | every Wednesday, after the send |
 | `launch-checklist.md` | the one-time setup, tick-box form | before issue 1 only |
+
+> **Where the commercial documents live.** `commercial-plan.md` and `issue-ledger.csv`
+> are maintained in a separate private repository, not in this one. Every reference to
+> them below — section numbers, the kill test, the ledger columns — points at that copy.
+> If you are reading this runbook without access to it, the operational procedure still
+> stands; only the numbers behind the commercial decisions are missing.
 
 **Source-of-truth order.** `editorial-policy.md` → `lint-rules.md` → this runbook. If
 the lint and the policy disagree, the policy wins and the lint is the thing to fix

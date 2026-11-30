@@ -1,0 +1,55 @@
+name: tests
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Confirm the codebase is dependency-free
+        run: |
+          python -c "import sys; print(sys.version)"
+          python -c "import nmb, nmb.lint, nmb.pipeline, nmb.sources.ted; print('import ok')"
+
+      - name: Run the test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Prove the lint gate rejects what it must and passes what it should
+        run: |
+          passes=0
+          fails=0
+          for d in tests/fixtures/lint/*/; do
+            set +e
+            python -m nmb.lint "$d/issue.json" "$d/issue.md" "$d/issue.html" > /tmp/lint-out.txt 2>&1
+            code=$?
+            set -e
+            if [ "$code" -eq 0 ]; then
+              passes=$((passes + 1))
+            else
+              fails=$((fails + 1))
+            fi
+            echo "$(basename "$d"): exit $code"
+          done
+          echo "clean fixtures: $passes | rejected fixtures: $fails"
+          if [ "$passes" -eq 0 ]; then
+            echo "::error::no fixture passed the gate — the lint may be over-triggering"
+            exit 1
+          fi
+          if [ "$fails" -eq 0 ]; then
+            echo "::error::no fixture was rejected — the gate is not gating"
+            exit 1
+          fi

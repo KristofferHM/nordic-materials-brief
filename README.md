@@ -11,6 +11,21 @@ behind logins.
 
 ---
 
+## Licence and what this repository does not contain
+
+Source-available, **all rights reserved** — see [LICENSE](LICENSE). Reading and
+reference only; no reuse, modification or redistribution without written permission.
+
+Included: the collectors, the relevance and scoring pipeline, the drafting and render
+layer, the 22-rule compliance lint with its specification, the editorial policy and the
+weekly runbook.
+
+Not included: the commercial plan and the issue ledger. They are operating documents
+maintained in a private repository, and no module here reads them at runtime — the
+pipeline runs from `docs/editorial-policy.md` and `docs/lint-rules.md` alone.
+
+---
+
 ## Quickstart
 
 ```bash
