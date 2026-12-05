@@ -89,9 +89,9 @@ Open one of those URLs in a browser and write down whether it loads. 403 is the 
 sentence in `docs/editorial-policy.md`: **issue 1 ships without ECHA items, and no ECHA item is ever written by hand.**
 That sentence is what stops a future you from quietly filling the gap from memory.
 
-### 3. A real classification defect I found while testing — **YOU or me**, 30 minutes
+### 3. A real classification defect, found and fixed — *done 2026-12-05*
 
-Item 04 of the rendered issue is a university purchase of a laser microdissection system, and it is drafted as a
+Item 04 of the first rendered issue was a university purchase of a laser microdissection system, drafted as a
 market-structure change:
 
 ```
@@ -99,17 +99,22 @@ market-structure change:
 ```
 
 The notice text is *"Statsbygg intends to enter into a contract with Ortomedic AS for the acquisition of a Leica LMD7
-laser microdissection system … without a prior call for competition."* The classifier matched
-`\bacquisition of\b` in `nmb/taxonomy.py` (the `market_structure` rule) on a **purchase of equipment**, so the item
-carries a paragraph about competition-authority case files that do not exist.
+laser microdissection system … without a prior call for competition."* The classifier matched the bare phrase
+`acquisition of` in `nmb/taxonomy.py` on a **purchase of equipment**, so the item carried a paragraph about
+competition-authority case files that do not exist.
 
-The interesting part is that this notice is more valuable than the draft admits: a negotiated procedure **without prior
-publication** means a contract is being handed to a named supplier right now. That is a business signal, not a
-structural one — and it deserves its own bucket or at least its own template.
+Fixed by narrowing the rule: an acquisition now counts only when its object names a business, operations, shares, a
+stake, a subsidiary, a division or assets, or a legal-form entity (`GmbH`, `AG`, `AB`, `ASA`, `Oy`, `A/S`, `NV`, `BV`,
+`plc`, `Ltd`, `Inc`). Two tests hold it: the real notice must classify as `procurement`, and "acquisition of Norrland
+Kemi AB" must still classify as `market_structure`. The whole suite (312 tests) passes, and a fresh collection now
+renders eight `[PROC]` items with `lint: pass - 0 fail, 0 warn`.
 
-Do not fix it by deleting the regex: `acquisition of <company>` is a genuine market-structure phrase. The honest fix is
-to require the object to look like an undertaking (a legal-form suffix, a capitalised name with `AS`/`AB`/`Oy`/`GmbH`
-nearby) and to add a test with this notice as the negative case.
+**One editorial question is left open, and it is yours.** With the false bucket gone, that notice no longer appears in
+the issue at all — because `PROC` carries the lowest score weight (0.06 against 0.22 for `STRUCT`) and the item falls
+below the cut. But a negotiated procedure **without prior publication** is a contract being handed to a named supplier
+right now, which is arguably the most actionable thing in the week. Either it earns its own bucket (a direct award) or
+`PROC` needs a sub-signal for non-competitive procedures. That is a product decision, not a bug, and it should be written
+into `docs/editorial-policy.md` before issue 1 ships.
 
 ### 4. Pick the eight — **YOU only**
 

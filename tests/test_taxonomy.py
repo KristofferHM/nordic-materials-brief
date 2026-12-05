@@ -58,6 +58,28 @@ class TaxonomyTests(unittest.TestCase):
             "market_structure",
         )
 
+    def test_acquisition_of_a_business_is_market_structure(self):
+        self.assertEqual(
+            taxonomy.classify("Acquisition of the battery materials business of a German supplier"),
+            "market_structure",
+        )
+        self.assertEqual(
+            taxonomy.classify("Acquisition of Norrland Kemi AB completed in March"),
+            "market_structure",
+        )
+
+    def test_acquisition_of_equipment_is_not_market_structure(self):
+        # A real TED notice (837.../842789-2026): a university buying a microscope
+        # matched a bare "acquisition of" rule and was drafted as a market-structure
+        # change, citing a competition case file that does not exist.
+        notice = (
+            "Norway - Laboratory, optical and precision equipments (excl. glasses). "
+            "Statsbygg intends to enter into a contract with Ortomedic AS for the "
+            "acquisition of a Leica LMD7 laser microdissection system for establishment "
+            "of a Deep Visual Proteomics platform, without a prior call for competition."
+        )
+        self.assertEqual(taxonomy.classify(notice, source="ted"), "procurement")
+
     def test_unknown_source_falls_back_to_procurement(self):
         self.assertEqual(taxonomy.classify("Anything at all", source="unknown"), "procurement")
         self.assertEqual(taxonomy.classify("", source="unknown"), "procurement")

@@ -99,7 +99,15 @@ _KEYWORD_RULES = (
         "market_structure",
         (
             r"\bmerger\b",
-            r"\bacquisition of\b",
+            # "acquisition of" alone is not a corporate action: a TED notice for
+            # "the acquisition of a Leica LMD7 laser microdissection system" matched
+            # the bare phrase and was drafted as a market-structure change, citing a
+            # competition-authority case file that did not exist (found 2026-12-05).
+            # The object has to name an undertaking's business or a legal-form entity.
+            r"\bacquisition of (?:the )?(?:[a-z0-9&.'\-]+ ){0,6}?"
+            r"(?:business|operations|shares|stake|subsidiary|division|assets)\b",
+            r"\bacquisition of (?:[a-z0-9&.'\-]+ ){0,4}?"
+            r"(?:gmbh|ag|ab|asa|oy|oyj|a/s|nv|bv|plc|ltd|limited|inc)\b",
             r"\bdivest(?:ment|s|ing)?\b",
             r"\btakeover\b",
             r"\bjoint venture\b",
